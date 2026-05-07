@@ -12,7 +12,7 @@ This function needs to run at the location where you want to place your multiblo
 # Example:
 
 ```mcfunction
-# Place a multiblock where the player clicks with a schematic item in front of them (placement mode facing)
+# Place a multiblock when the player clicks in front of them (placement mode facing)
 execute if entity @s[y_rotation=-45..45] run return run function #mtb-generated:tech_datapack/industrial_furnace/summon_instance {args:{"rotation":0}}
 execute if entity @s[y_rotation=45..135] run return run function #mtb-generated:tech_datapack/industrial_furnace/summon_instance {args:{"rotation":90}}
 execute if entity @s[y_rotation=135..225] run return run function #mtb-generated:tech_datapack/industrial_furnace/summon_instance {args:{"rotation":180}}
