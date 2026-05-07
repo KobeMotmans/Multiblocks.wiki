@@ -1,4 +1,4 @@
-``#mtb-generated:<namespace>/<multiblock_id>/summon_instance {args:{}}``
+``#mtb-generated:<namespace>/<multiblock_id>/summon_instance {args:{<arguments>}}``
 
 This function is used to summon a new instance of your multiblock. It will only summon the marker. The position of the marker will vary depending on the placement mode selected.
 
