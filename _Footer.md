@@ -1,3 +1,1 @@
-
-***
-> Made by ~ShelfHead and ~theblackswitch
+by ~ShelfHead and ~theblackswitch
