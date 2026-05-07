@@ -1,0 +1,79 @@
+Welcome to the Multiblocks documentation. Here you can find short refrences and examples on how to setup and use this library.
+
+> [!NOTE]
+> In this wiki, everything between <> needs to be replaced with the appropriate value
+
+# 🖥️Installation
+To use this library you first need to install [beet](https://mcbeet.dev). You can take a look at their documentation on how to do that. (Go check it out, it's really cool!). It's best to familiarize yourself with beet before using this library.
+
+Next you install the pypackage ``$pip install mcmultiblocks`` in your local beet envrionment.<br>
+After that you add the plugin to the beet pipeline: 
+```json
+"require": [
+   "mcmultiblocks"
+]
+```
+
+
+
+# 🛠️Getting Started
+Using this library is really easy due to our focus on development ease and portability.
+
+## Generating the right files
+The library makes use of a new json file in ``data/<namespace>/multiblock``. Here is the file structure:
+
+<img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> root<br>
+┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **id***: the id of your multiblock. You'll later use this to interact with your multiblock.<br>
+┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **structure***: a refrence to a [structure file](https://minecraft.wiki/w/Structure_file)<br>
+┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **anchor_mode***: determines the rotation anchor for this multiblock. Can be ``center``, ``corner``<br>
+┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **place_mode***: determines how the multiblock is placed when positioned. Can be ``center``, ``corner``, ``facing``<br>
+┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **callback***<br>
+┃┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **on_place**: A command. This command will run when an instance of your multiblock is placed as and at the root controlling marker for that multiblock<br>
+┃┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **on_complete**: A command. This function will run once an instance of your multiblock is completed as and at the root controlling marker for that multiblock<br>
+┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_list.png" style="image-rendering: pixelated"> **conditions***: additional conditions that all need to be true inorder for the multiblock to complete<br>
+&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> A command that must return a success value inorder to complete. The commands run as and at the root marker of the multiblock instance
+
+<sup><sub>* required<sub><sup>
+
+For example:
+``data/tech_datapack/multiblock/industrial_furnace``
+```json
+{
+    "id" : "industrial_furnace",
+    "structure": "tech_datapack:multiblock/industrial_furnace",
+    "anchor_mode": "center",
+    "place_mode": "facing",
+    "callback": {
+        "on_place": "function tech_datapack:industrial_furnace/custom_block/summon_blueprint_markers",
+        "on_complete": "say industrial furnace completed"
+    },
+    "conditions": [
+        "function tech_datapack:industrial_furnace/custom_block/check_location"
+    ]
+}
+```
+
+Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock.
+
+## Spawning your multiblock
+Inorder to summon an instance of your multiblock, you can run the function tag: ``#mtb-generated:<your_namespace>/<id_of_your_multiblock>/summon_instance``. This will spawn the root marker, which from now on will be used to interact with this  multiblock instance. Inorder to select the marker, use the selector ``@e[type=marker,tag=mtb.<namespace>-<multiblock_id>,tag=mtb.root``.
+
+> [!NOTE]
+> Depending on the placement mode you've chosen in the json file, the location of the marker may vary.
+
+Now you've succesfully summoned, you can finally show the blueprint by running the function tag ``#mtb-generated:<namespace>/<multiblock_id>/blueprint/show`` as the root multiblock marker. This should summon all the block displays and item displays used as a schematic for the end user. It will also enable the blueprint block checking and show wrong blocks.
+
+# ⚡Next steps
+Now you know how to summon a basic multiblock, you can start customizing the behaviour of your multiblock using our built in user friendly functions. Take a look at the [function refrence](https://github.com/*) or the [examples folder](https://github.com/*)
+
+# 🫂Collaboration
+Thanks for your interest in collaborating, we love your intent to improve this open source project.
+
+All of our code is written in the [pypackage folder](https://github.com/*) in this repo. You can make a private beet project and import the plugin in order to test your code.
+
+Whilst contributing, we'd like it if you would follow some rules:
+- Please document all your code. New features require new wiki pages
+- Comment your code so other users can understand what's happening
+- Please write clean and visually pleasing code
+- AI for this project may not be used as it usually creates bad code
+- If you don't know what your doing, please make a feature request instead
