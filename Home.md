@@ -60,7 +60,7 @@ For example:
 Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock.
 
 ## Spawning your multiblock
-In order to summon an instance of your multiblock, you can run the function tag: ``#mtb-generated:<your_namespace>/<id_of_your_multiblock>/summon_instance``. This will spawn the root marker, which from now on will be used to interact with this  multiblock instance. Inorder to select the marker, use the selector ``@e[type=marker,tag=mtb.<namespace>-<multiblock_id>,tag=mtb.root``.
+In order to summon an instance of your multiblock, you can run the function tag: ``#mtb-generated:<your_namespace>/<id_of_your_multiblock>/summon_instance``. This will spawn the root marker, which from now on will be used to interact with this  multiblock instance. In order to select the marker, use the selector ``@e[type=marker,tag=mtb.<namespace>-<multiblock_id>,tag=mtb.root``.
 
 > [!NOTE]
 > Depending on the placement mode you've chosen in the json file, the location of the marker may vary.
