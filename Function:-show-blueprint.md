@@ -2,6 +2,8 @@
 
 This function is used to show the blueprint block displays. It renders a fully visual guide on how to build the multiblock which we refer to as the "blueprint".
 
+![an example image](https://github.com/KobeMotmans/Multiblocks/blob/dev/docs/images/industrial_furnace.png?raw=true)
+
 # Context:
 This function needs to run as the root marker of the multiblock instance that you want to remove.
 
