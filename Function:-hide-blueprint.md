@@ -1,4 +1,4 @@
-``#mtb-generated:<namespace>/<multiblock_id>/summon_instance {args:{<arguments>}}``
+``#mtb-generated:<namespace>/<multiblock_id>/blueprint/hide {args:{<arguments>}}``
 
 This function is used to hide the blueprint. Take a look at [show blueprint](./Function:-show-blueprint) for more info about blueprints.
 
