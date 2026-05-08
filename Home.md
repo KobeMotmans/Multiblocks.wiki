@@ -13,6 +13,7 @@ After that you add the plugin to the beet pipeline:
    "mcmultiblocks"
 ]
 ```
+Now you should have successfully added multiblocks to your datapack. Let's get into using it!
 
 
 
@@ -75,5 +76,5 @@ Whilst contributing, we'd like it if you would follow some rules:
 - Please document all your code. New features require new wiki pages
 - Comment your code so other users can understand what's happening
 - Please write clean and visually pleasing code
-- AI for this project may not be used as it usually creates bad code
+- AI for this project may not be used because it usually generates bad and unreadable code
 - If you don't know what your doing, please make a feature request instead
