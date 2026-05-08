@@ -3,7 +3,10 @@
 This function is used to hide the blueprint. Take a look at [show blueprint](./Function:-show-blueprint) for more info about blueprints.
 
 # Context:
-This function needs to run as the root marker of the multiblock instance you want to edit
+This function needs to run as the root marker of the multiblock instance you want to edit.
+
+> [!NOTE]
+> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
 
 # Example:
 
