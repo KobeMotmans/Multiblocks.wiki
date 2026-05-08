@@ -4,7 +4,7 @@ This function is used to move the whole multiblock to the current position.
 
 # Context:
 This function needs to run as the root marker of the multiblock instance that you want to edit.
-It also needs to run at the position you want to move the multiblock to.
+It also needs to run at the new position for the multiblock.
 
 > [!NOTE]
 > You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
