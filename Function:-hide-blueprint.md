@@ -17,4 +17,4 @@ This function needs to run as the root marker of the multiblock instance you wan
 scoreboard players operation #search tbs.ID = @s tbs.ID
 
 
-execute ubless items entity @s armor.head *[minecraft:custom_data~{"goggles":true}] as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/blueprint/hide```
+execute unless items entity @s armor.head *[minecraft:custom_data~{"goggles":true}] as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/blueprint/hide```
