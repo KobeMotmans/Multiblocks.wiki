@@ -11,10 +11,7 @@ This function needs to run as the root marker of the multiblock instance that yo
 # Example:
 
 ```mcfunction
-# Remove the multiblock when unequips a custom goggles item
+# Remove the multiblock when complete (runs during the on complete event)
 
-# The implementing datapack uses a custom player ID system to link the multiblock with the player
-scoreboard players operation #search tbs.ID = @s tbs.ID
-
-execute unless items entity @s armor.head *[minecraft:custom_data~{"goggles":true}] as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/remove_instance
+function #mtb-generated:tech_datapack/industrial_furnace/remove_instance
 ```
