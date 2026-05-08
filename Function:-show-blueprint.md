@@ -1,11 +1,11 @@
 ``#mtb-generated:<namespace>/<multiblock_id>/blueprint/show``
 
-This function is used to show the blueprint block displays. It renders a fully visual guide on how to build the multiblock which we refer to as the "blueprint".
+This function is used to show the blueprint block displays. It renders a fully visual guide on how to build the multiblock which we refer to as the "blueprint". Running this function will also enable checking for multiblock completion and correct block placement.
 
 ![an example image](https://github.com/KobeMotmans/Multiblocks/blob/dev/docs/images/industrial_furnace.png?raw=true)
 
 # Context:
-This function needs to run as the root marker of the multiblock instance that you want to remove.
+This function needs to run as the root marker of the multiblock instance that you want to edit.
 
 > [!NOTE]
 > You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
