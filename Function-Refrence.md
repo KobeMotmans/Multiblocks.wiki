@@ -8,3 +8,10 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [hide blueprint](./Function:-hide-blueprint)
 - [show outline](./Function:-show-outline)
 - [hide outline](./Function:-hide-outline)
+### Transform
+- [rotate clockwise](./Function:-rotate-clockwise)
+- [rotate counterclockwise](./Function:-rotate-counterclockwise)
+- [mirror](./Function:-mirror)
+- [move](./Function:-move)
+- [set position](./Function:-set-position)
+### Get data
