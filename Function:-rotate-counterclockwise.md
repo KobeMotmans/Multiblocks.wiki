@@ -16,5 +16,5 @@ This function needs to run as the root marker of the multiblock instance you wan
 # The implementing datapack uses a player ID system to link the multiblocks with the player
 scoreboard players operation #search tbs.ID = @s tbs.ID
 
-execute if score @s schematic.menu matches 2 if score @s schematic.click matches 1.. as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,tag=td.currently_placing,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/rotate/counterclockwise
+execute if score @s schematic.menu matches 3 if score @s schematic.click matches 1.. as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,tag=td.currently_placing,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/rotate/counterclockwise
 ```
