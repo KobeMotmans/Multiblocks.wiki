@@ -1,4 +1,4 @@
-``#mtb-generated:<namespace>/<multiblock_id>/outline/hide {args:{<arguments>}}``
+``#mtb-generated:<namespace>/<multiblock_id>/outline/hide``
 
 This function is used to hide the outline. Take a look at [show outline](./Function:-show-outline) for more info about outlines.
 
