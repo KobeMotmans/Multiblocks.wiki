@@ -10,7 +10,7 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [hide outline](./Function:-hide-outline)
 ### Transform
 - [rotate clockwise](./Function:-rotate-clockwise)
-- [rotate counterclockwise](./Function:-rotate-counter-clockwise)
+- [rotate counter clockwise](./Function:-rotate-counter-clockwise)
 - [mirror](./Function:-mirror)
 - [move](./Function:-move)
 - [set position](./Function:-set-position)
