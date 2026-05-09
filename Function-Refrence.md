@@ -15,3 +15,10 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [move](./Function:-move)
 - [set position](./Function:-set-position)
 ### Get data
+- [get rotation](./Function:-get-rotation)
+- [get block count](./Function:-get-block-count)
+- [get progress](./Function:-get-progress)
+- [is mirrored](./Function:-is-mirrored)
+- [is outline visible](./Function:-is-outline-visible)
+- [is blueprint visible](./Function:-is-blueprint-visible)
+- [check conditions](./Function:-check-conditions)
