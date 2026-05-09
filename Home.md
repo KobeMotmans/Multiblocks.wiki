@@ -60,7 +60,7 @@ For example:
 }
 ```
 
-Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock.
+Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock. Air blocks will be rquired inorder for your multiblock to complete.
 
 ## Spawning your multiblock
 In order to summon an instance of your multiblock, you can run the function tag: ``#mtb-generated:<your_namespace>/<id_of_your_multiblock>/summon_instance``. This will spawn the root marker, which from now on will be used to interact with this  multiblock instance. In order to select the marker, use the selector ``@e[type=marker,tag=mtb.<namespace>-<multiblock_id>,tag=mtb.root``.
