@@ -1,1 +1,1 @@
-written by ~theblackswitch
+wiki written by ~theblackswitch
