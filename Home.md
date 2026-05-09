@@ -20,6 +20,9 @@ Now you should have successfully added multiblocks to your datapack. Let's get i
 # 🛠️Getting Started
 Using this library is really easy due to our focus on development ease and portability.
 
+## Building your structure
+To start, just build a normal structure and save it in a structure block as usual. Find the ``.nbt`` file in ``<your_world>/generated`` and move it into your datapack under ``<namespace>/structure``. You can use structure voids in your structure inorder to make your multiblock ignore those spots.
+
 ## Generating the right files
 The library makes use of a new json file in ``data/<namespace>/multiblock``. Here is the file structure:
 
@@ -66,6 +69,9 @@ In order to summon an instance of your multiblock, you can run the function tag:
 > Depending on the placement mode you've chosen in the json file, the location of the marker may vary.
 
 Now you've succesfully summoned, you can finally show the blueprint by running the function tag ``#mtb-generated:<namespace>/<multiblock_id>/blueprint/show`` as the root multiblock marker. This should summon all the block displays and item displays used as a schematic for the end user. It will also enable the blueprint block checking and show wrong blocks.
+
+# 🪲 Debugging your multiblocks
+This library also includes an extensive debugging feature so you can exactly see what's going on with your multiblock. Inorder to enable this feature, add the tag ``mtb.debug`` to yourself. After that you run a ``/reload`` command so the library detects it. (That way, we can optimize the debugging commands to a single score check when it's not enabled so we don't have much overhead.)
 
 # ⚡Next steps
 Now you know how to summon a basic multiblock, you can start customizing the behaviour of your multiblock using our built in user friendly functions. Take a look at the [function refrence](https://github.com/*) or the [examples folder](https://github.com/*)
