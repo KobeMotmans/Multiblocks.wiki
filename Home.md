@@ -75,9 +75,14 @@ Thanks for your interest in collaborating, we love your intent to improve this o
 
 All of our code is written in the [pypackage folder](https://github.com/*) in this repo. You can make a private beet project and import the plugin in order to test your code.
 
-Whilst contributing, we'd like it if you would follow some rules:
-- Please document all your code. New features require new wiki pages
-- Comment your code so other users can understand what's happening
-- Please write clean and visually pleasing code
-- AI for this project may not be used because it usually generates bad and unreadable code
-- If you don't know what your doing, please make a feature request instead
+Inorder to setup a development environment:
+1. Clone the repositiory
+2. Make a virtual environment (Call it ``venv``) inside the root folder (it's already added to the git ignore)
+3. Download our development environment [here](https://github.com/KobeMotmans/Multiblocks/releases/tag/dev-env)
+4. Unzip the folder and move it into the repository root (normally, all folders/files should already be added to the git ignore)
+
+Now you have installed a beet project for development, link it to your world so you can test your changes ingame.
+If you're using visual studio code, you can run the task ``run_beet`` to build the project. It will also install all the requirements needed to run the project.
+
+> [!WARNING]
+> Fully AI generated Pull Requests won't be accepted
