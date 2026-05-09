@@ -22,3 +22,5 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [is outline visible](./Function:-is-outline-visible)
 - [is blueprint visible](./Function:-is-blueprint-visible)
 - [check conditions](./Function:-check-conditions)
+### Misc
+- [build structure](./Function:-build-structure)
