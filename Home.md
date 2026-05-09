@@ -74,7 +74,7 @@ Now you've succesfully summoned, you can finally show the blueprint by running t
 This library also includes an extensive debugging feature so you can exactly see what's going on with your multiblock. Inorder to enable this feature, add the tag ``mtb.debug`` to yourself. After that you run a ``/reload`` command so the library detects it. (That way, we can optimize the debugging commands to a single score check when it's not enabled so we don't have much overhead.)
 
 # ⚡Next steps
-Now you know how to summon a basic multiblock, you can start customizing the behaviour of your multiblock using our built in user friendly functions. Take a look at the [function refrence](https://github.com/*) or the [examples folder](https://github.com/*)
+Now you know how to summon a basic multiblock, you can start customizing the behaviour of your multiblock using our built in user friendly functions. Take a look at the [function refrence](https://github.com/KobeMotmans/Multiblocks/wiki/Function-Refrence) or the [examples folder](https://github.com/*)
 
 # 🫂Collaboration
 Thanks for your interest in collaborating, we love your intent to improve this open source project.
