@@ -16,7 +16,7 @@ The rotation of the multiblock instance. One of: ``0``, ``90``, ``180``, ``270``
 ```mcfunction
 # Reset the rotation of the multiblock back to 0 (run as the multiblock root)
 
-execute store result #rotation temp run function #mtb-generated:tech_datapack/industrial_furnace/get_rotation
+execute store result score #rotation temp run function #mtb-generated:tech_datapack/industrial_furnace/get_rotation
 
 execute if score #rotation temp matches 0 run return 0
 execute if score #rotation temp matches 90 run return run function #mtb-generated:tech_datapack/industrial_furnace/rotate/clockwise
