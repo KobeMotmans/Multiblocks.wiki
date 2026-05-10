@@ -1,4 +1,6 @@
-Welcome to the Multiblocks documentation. Here you can find short refrences and examples on how to setup and use this library.
+![](https://github.com/KobeMotmans/Multiblocks/blob/dev/docs/images/logo_banner.png)
+
+Welcome to the documentation. Here you can find short refrences and examples on how to setup and use this library.
 
 > [!NOTE]
 > In this wiki, everything between <> needs to be replaced with the appropriate value
