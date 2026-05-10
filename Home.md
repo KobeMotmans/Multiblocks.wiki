@@ -23,7 +23,7 @@ Now you should have successfully added multiblocks to your datapack. Let's get i
 Using this library is really easy due to our focus on development ease and portability.
 
 ## Building your structure
-To start, just build a normal structure and save it in a structure block as usual. Find the ``.nbt`` file in ``<your_world>/generated`` and move it into your datapack under ``<namespace>/structure``. You can use structure voids in your structure inorder to make your multiblock ignore those spots.
+To start, just build a normal structure and save it in a structure block as usual. Find the ``.nbt`` file in ``<your_world>/generated`` and move it into your datapack under ``<namespace>/structure``. You can use structure voids in your structure inorder to make your multiblock ignore those spots. Air blocks will be required inorder for your multiblock to complete.
 
 ## Generating the right files
 The library makes use of a new json file in ``data/<namespace>/multiblock``. Here is the file structure:
@@ -62,7 +62,11 @@ For example:
 }
 ```
 
-Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock. Air blocks will be rquired inorder for your multiblock to complete.
+Once you've successfully added your multiblock file, you can build your beet project. This will generate all the neccessary files so you can interact with your multiblock.
+
+> [!WARNING]
+> For some reason, windows has a file path length limit. This means that sometimes (when your blocks have many different blockstates) this limit can be reached although we have compressed the length already quite a lot. <br><br>
+If you're experiencing a bug where checks are not running correctly. Go take a look in your linked path and compare it to the build to see if all the files get properly copied over. When you've reached this limit, make a github issue and we'll see what we can do.
 
 ## Spawning your multiblock
 In order to summon an instance of your multiblock, you can run the function tag: ``#mtb-generated:<your_namespace>/<id_of_your_multiblock>/summon_instance``. This will spawn the root marker, which from now on will be used to interact with this  multiblock instance. In order to select the marker, use the selector ``@e[type=marker,tag=mtb.<namespace>-<multiblock_id>,tag=mtb.root``.
