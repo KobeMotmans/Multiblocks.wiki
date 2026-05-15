@@ -3,10 +3,10 @@
 Clear all blocks from the multiblock.
 
 # Context:
-This function needs to run as the root marker of the multiblock instance you want to build.
+This function needs to run as the root of the multiblock instance you want to build.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 # Example:
 
