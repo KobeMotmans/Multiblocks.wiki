@@ -3,11 +3,11 @@
 This function is used to move the whole multiblock to the current position.
 
 # Context:
-This function needs to run as the root marker of the multiblock instance that you want to edit.
+This function needs to run as the root of the multiblock instance that you want to edit.
 It also needs to run at the new position for the multiblock.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 # Example:
 
@@ -17,6 +17,6 @@ It also needs to run at the new position for the multiblock.
 # The implementing datapack uses a player ID system to link the multiblocks with the player
 scoreboard players operation #search tbs.ID = @s tbs.ID
 
-execute if score @s schematic.menu matches 2 if score @s schematic.click matches 1.. as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,tag=td.currently_placing,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/move/incr_x
+execute if score @s schematic.menu matches 2 if score @s schematic.click matches 1.. as @e[type=minecraft:block_display,tag=tech_datapack-industrial_furnace,tag=mtb.root,tag=td.currently_placing,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/move/incr_x
 
 ```
