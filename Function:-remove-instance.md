@@ -6,7 +6,7 @@ This function is used to remove the entire multiblock. This includes all display
 This function needs to run as the root marker of the multiblock instance that you want to remove.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
 
 # Example:
 
