@@ -5,10 +5,10 @@ This function is used to show the outline for your multiblock. It can be used to
 ![an example image](https://github.com/KobeMotmans/Multiblocks/blob/dev/docs/images/industrial_furnace_outline.png?raw=true)
 
 # Context:
-This function needs to run as the root marker of the multiblock instance that you want to edit.
+This function needs to run as the root of the multiblock instance that you want to edit.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 # Example:
 
