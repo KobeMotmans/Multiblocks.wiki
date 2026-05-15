@@ -5,10 +5,10 @@ This function is used to show the blueprint block displays. It renders a fully v
 ![an example image](https://github.com/KobeMotmans/Multiblocks/blob/dev/docs/images/industrial_furnace.png?raw=true)
 
 # Context:
-This function needs to run as the root marker of the multiblock instance that you want to edit.
+This function needs to run as the root of the multiblock instance that you want to edit.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 # Example:
 
@@ -19,5 +19,5 @@ This function needs to run as the root marker of the multiblock instance that yo
 scoreboard players operation #search tbs.ID = @s tbs.ID
 
 
-execute if items entity @s armor.head *[minecraft:custom_data~{"goggles":true}] as @e[type=minecraft:marker,tag=tech_datapack-industrial_furnace,tag=mtb.root,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/blueprint/show
+execute if items entity @s armor.head *[minecraft:custom_data~{"goggles":true}] as @e[type=minecraft:block_display,tag=tech_datapack-industrial_furnace,tag=mtb.root,predicate=tech_datapack:match_player_id] run function #mtb-generated:tech_datapack/industrial_furnace/blueprint/show
 ```
