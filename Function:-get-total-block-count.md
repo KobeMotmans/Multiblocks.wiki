@@ -3,10 +3,10 @@
 This function is used to get the amount of blocks that need to be correct for the multiblock to complete.
 
 # Context:
-This function needs to run as the root marker of the multiblock instance you want inspect.
+This function needs to run as the root of the multiblock instance you want inspect.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 ### Return:
 <ins>block count</ins>: The amount of blocks in the structure.
@@ -14,7 +14,7 @@ This function needs to run as the root marker of the multiblock instance you wan
 # Example:
 
 ```mcfunction
-# Calculate the progress of the multiblock in a percentage and show it in the action bar (run as the multiblock)
+# Calculate the progress of the multiblock in a percentage and show it in the action bar (run as the multiblock root)
 
 scoreboard players set #100 temp 100
 
