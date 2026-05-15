@@ -29,23 +29,7 @@ Using this library is really easy due to our focus on development ease and porta
 To start, just build a normal structure and save it in a structure block as usual. Find the ``.nbt`` file in ``<your_world>/generated`` and move it into your datapack under ``<namespace>/structure``. You can use structure voids in your structure inorder to make your multiblock ignore those spots. Air blocks will be required inorder for your multiblock to complete.
 
 ## Generating the right files
-The library makes use of a new json file in ``data/<namespace>/multiblock``. Here is the file structure:
-
-<img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> root<br>
-┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **id***: the id of your multiblock. You'll later use this to interact with your multiblock.<br>
-┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **structure***: a refrence to a [structure file](https://minecraft.wiki/w/Structure_file)<br>
-┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **anchor_mode***: determines the rotation anchor for this multiblock. Can be ``center``, ``corner``<br>
-┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **place_mode***: determines how the multiblock is placed when positioned.<br>
-┃&emsp;&nbsp;&nbsp;Can be ``center``, ``corner``, ``facing``<br>
-┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **callback***<br>
-┃┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **on_place**: A command. This command will run when an instance of your multiblock is placed<br>
-┃┃&emsp;&nbsp;&nbsp;as and at the root controlling marker for that multiblock<br>
-┃┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **on_complete**: A command. This function will run once an instance of your multiblock is completed<br>
-┃&emsp;&emsp;&nbsp;&nbsp;as and at the root controlling marker for that multiblock<br>
-┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_list.png" style="image-rendering: pixelated"> **conditions***: additional conditions that all need to be true inorder for the multiblock to complete<br>
-&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> A command that must return a success value inorder to complete. The commands run as and at the root marker of the multiblock instance
-
-<sup><sub>* required<sub><sup>
+The library makes use of a new json file in ``data/<namespace>/multiblock``. You can find the complete file structure [here](./.Json-File-Structure)
 
 For example:
 ``data/tech_datapack/multiblock/industrial_furnace``
