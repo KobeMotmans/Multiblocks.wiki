@@ -5,6 +5,9 @@ Welcome to the documentation. Here you can find short refrences and examples on 
 > [!NOTE]
 > In this wiki, everything between <> needs to be replaced with the appropriate value
 
+> [!NOTE]
+> This library follows the [smithed conventions](https://docs.smithed.dev/conventions/)!
+
 # 🖥️Installation
 To use this library you first need to install [beet](https://mcbeet.dev). You can take a look at their documentation on how to do that. (Go check it out, it's really cool!). It's best to familiarize yourself with beet before using this library.
 
