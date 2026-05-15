@@ -3,10 +3,10 @@
 This function is used to get the current rotation state of the multiblock.
 
 # Context:
-This function needs to run as the root marker of the multiblock instance you want inspect.
+This function needs to run as the root of the multiblock instance you want inspect.
 
 > [!NOTE]
-> You can use the selector ``@e[type=minecraft:marker,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root marker
+> You can use the selector ``@e[type=minecraft:block_display,tag=<namespace>-<multiblock_id>,tag=mtb.root]`` to find the root
 
 ### Return:
 The rotation of the multiblock instance. One of: ``0``, ``90``, ``180``, ``270``
