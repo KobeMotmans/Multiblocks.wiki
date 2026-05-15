@@ -15,6 +15,7 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [mirror](./Function:-mirror)
 - [move](./Function:-move)
 - [set position](./Function:-set-position)
+- [set rotation](./Function:-set-rotation)
 ### Get data
 - [get rotation](./Function:-get-rotation)
 - [get total block count](./Function:-get-total-block-count)
