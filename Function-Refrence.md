@@ -8,6 +8,7 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [hide blueprint](./Function:-hide-blueprint)
 - [show outline](./Function:-show-outline)
 - [hide outline](./Function:-hide-outline)
+- [modify outline](./Function:-modify-outline)
 ### Transform
 - [rotate clockwise](./Function:-rotate-clockwise)
 - [rotate counter clockwise](./Function:-rotate-counter-clockwise)
@@ -17,10 +18,13 @@ Welcome the the refrence manual. On this page, you can find each function and th
 ### Get data
 - [get rotation](./Function:-get-rotation)
 - [get total block count](./Function:-get-total-block-count)
+- [get block count](./Function:-get-block-count)
 - [get progress](./Function:-get-progress)
+- [get remaining block count](./Function:-get-remaining-block-count)
 - [is mirrored](./Function:-is-mirrored)
 - [is outline visible](./Function:-is-outline-visible)
 - [is blueprint visible](./Function:-is-blueprint-visible)
 - [check conditions](./Function:-check-conditions)
 ### Misc
 - [build structure](./Function:-build-structure)
+- [clear area]((./Function:-clear-area)
