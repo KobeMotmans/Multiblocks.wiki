@@ -29,7 +29,7 @@ Using this library is really easy due to our focus on development ease and porta
 To start, just build a normal structure and save it in a structure block as usual. Find the ``.nbt`` file in ``<your_world>/generated`` and move it into your datapack under ``<namespace>/structure``. You can use structure voids in your structure inorder to make your multiblock ignore those spots. Air blocks will be required inorder for your multiblock to complete.
 
 ## Generating the right files
-The library makes use of a new json file in ``data/<namespace>/multiblock``. You can find the complete file structure [here](./.Json-File-Structure)
+The library makes use of a new json file in ``data/<namespace>/multiblock``. You can find the complete file structure [here](./.Json-File)
 
 For example:
 ``data/tech_datapack/multiblock/industrial_furnace``
