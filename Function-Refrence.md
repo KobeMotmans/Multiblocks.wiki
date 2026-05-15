@@ -27,4 +27,4 @@ Welcome the the refrence manual. On this page, you can find each function and th
 - [check conditions](./Function:-check-conditions)
 ### Misc
 - [build structure](./Function:-build-structure)
-- [clear area]((./Function:-clear-area)
+- [clear area](./Function:-clear-area)
