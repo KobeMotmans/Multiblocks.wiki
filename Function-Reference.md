@@ -1,4 +1,4 @@
-Welcome the the refrence manual. On this page, you can find each function and their use cases.
+Welcome the the reference manual. On this page, you can find each function and their use cases.
 
 ### Handle Instances
 - [summon instance](./Function:-summon-instance)
