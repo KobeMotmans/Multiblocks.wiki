@@ -1,3 +1,8 @@
+# <ins>V0.1.4-alpha</ins> (18/05/2026)
+
+### Bugs fixed
+- The callback position wasn't running on the marker's position
+
 # <ins>V0.1.3-alpha</ins> (16/05/2026)
 
 ### New features:
